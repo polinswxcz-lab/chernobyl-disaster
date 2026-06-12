@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <img src="{% static 'images/reactor.jpg' %}">
+</section>
+
+<section class="page">
+
+<h2>The Chernobyl Disaster</h2>
+
+<div class="info-box">
+<p>
+On April 26, 1986, Reactor No. 4 exploded during a safety test.
+</p>
+</div>
+
+<div class="info-box">
+<p>
+Radioactive materials spread across Europe.
+</p>
+</div>
+
+<div class="info-box">
+<p>
+Pripyat was evacuated and remains abandoned.
+</p>
+</div>
+
+</section>
+
+{% endblock %}

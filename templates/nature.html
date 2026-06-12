@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <img src="{% static 'images/nature.jpg' %}">
+</section>
+
+<section class="page">
+
+<h2>Nature Returns</h2>
+
+<p class="intro">
+Wildlife gradually reclaimed the exclusion zone.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Wolves</h3>
+<p>Large populations now live in the forests.</p>
+</div>
+
+<div class="card">
+<h3>Elk</h3>
+<p>Animals returned after human evacuation.</p>
+</div>
+
+<div class="card">
+<h3>Wild Horses</h3>
+<p>Rare species adapted successfully.</p>
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}

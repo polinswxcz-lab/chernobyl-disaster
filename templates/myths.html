@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <img src="{% static 'images/pripyat.jpg' %}">
+</section>
+
+<section class="page">
+
+<h2>Myths & Facts</h2>
+
+<div class="fact-card">
+
+<h3>Myth</h3>
+<p>The whole zone is deadly.</p>
+
+<h3>Fact</h3>
+<p>Radiation differs depending on location.</p>
+
+</div>
+
+<div class="fact-card">
+
+<h3>Myth</h3>
+<p>No animals live there.</p>
+
+<h3>Fact</h3>
+<p>Many species returned.</p>
+
+</div>
+
+</section>
+
+{% endblock %}

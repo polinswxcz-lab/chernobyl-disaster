@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <img src="{% static 'images/hero.jpg' %}" alt="Chernobyl">
+
+    <div class="hero-content">
+        <h2>Chernobyl: Then and Now</h2>
+        <p>
+            Explore the history, impact and transformation of the Chernobyl Exclusion Zone.
+        </p>
+    </div>
+</section>
+
+<section class="page">
+
+    <h2>About the Project</h2>
+
+    <p class="intro">
+        This site is a small educational project about the Chernobyl disaster,
+        its consequences and how nature recovered after humans left.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📜 History</h3>
+            <p>What happened on April 26, 1986.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌿 Nature</h3>
+            <p>How wildlife returned to the exclusion zone.</p>
+        </div>
+
+        <div class="card">
+            <h3>☢️ Facts</h3>
+            <p>Myths vs reality about Chernobyl.</p>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

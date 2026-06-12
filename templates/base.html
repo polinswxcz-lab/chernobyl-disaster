@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chernobyl: Then and Now</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="wrapper">
+
+<header>
+    <div class="container">
+        <h1>Chernobyl: Then and Now</h1>
+
+        <nav>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'accident' %}">The Accident</a>
+            <a href="{% url 'nature' %}">Nature Returns</a>
+            <a href="{% url 'myths' %}">Myths & Facts</a>
+        </nav>
+    </div>
+</header>
+
+<main class="content">
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    <p>Educational Django Project © 2026</p>
+</footer>
+
+</div>
+
+</body>
+</html>
